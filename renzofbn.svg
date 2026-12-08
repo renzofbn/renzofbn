@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" role="img" aria-labelledby="title description">
+  <title id="title">Renzo Valentin (@renzofbn)</title>
+  <desc id="description">Software engineer since before the AI boom. Code is a tool. Solutions are the goal.</desc>
+  <style>
+    .shell { font: 20px ui-monospace, Menlo, Consolas, "Liberation Mono", monospace; }
+    .titlebar { font: 600 15px system-ui, sans-serif; }
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: blink 1.1s step-end 2; }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <clipPath id="window">
+      <rect x="1" y="1" width="838" height="288" rx="15"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#window)">
+    <rect x="1" y="1" width="838" height="288" fill="#202020"/>
+    <rect x="1" y="1" width="838" height="44" fill="#303030"/>
+    <path d="M1 45.5h838" stroke="#454545"/>
+    <g aria-hidden="true">
+      <circle cx="23" cy="23" r="6" fill="#ff5f57"/>
+      <circle cx="43" cy="23" r="6" fill="#febc2e"/>
+      <circle cx="63" cy="23" r="6" fill="#28c840"/>
+    </g>
+    <text class="titlebar" x="420" y="28" text-anchor="middle" fill="#ddd">renzofbn — zsh</text>
+    <g class="shell" fill="#f1f1f1">
+      <text x="30" y="82"><tspan fill="#d7ff1e">renzofbn ~ %</tspan> whoami</text>
+      <text x="30" y="109" fill="#c4c4c4">renzofbn</text>
+      <text x="30" y="150"><tspan fill="#d7ff1e">renzofbn ~ %</tspan> cat profile.txt</text>
+      <text x="30" y="178" font-weight="700">Renzo Valentin</text>
+      <text x="30" y="205" fill="#c4c4c4">Software engineer since before the AI boom.</text>
+      <text x="30" y="232" fill="#c4c4c4">Code is a tool. Solutions are the goal.</text>
+      <text x="30" y="268" fill="#d7ff1e">renzofbn ~ %</text>
+      <rect class="cursor" x="175" y="252" width="11" height="19" fill="#d7ff1e"/>
+    </g>
+    <g transform="translate(685 109) scale(.235)" role="img" aria-label="Importa">
+      <rect width="480" height="480" rx="82" fill="#292929" stroke="#454545" stroke-width="5"/>
+      <path fill="#f7f7f7" d="M84 126h64l76 228h-64zm104 0h132l76 228H264z"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="838" height="288" rx="15" fill="none" stroke="#454545"/>
+</svg>
